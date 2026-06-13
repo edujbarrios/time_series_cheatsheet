@@ -41,3 +41,13 @@ Attribution is required to:
 
 **Eduardo J. Barrios**  
 GitHub: **edujbarrio**
+
+## Citation
+
+If you find this project useful, you can cite it in your work or research as:
+
+```text
+Barrios, Eduardo J. (2026). Time Series Cheatsheet.
+GitHub: https://github.com/edujbarrio/time-series-cheatsheet
+License: CC BY-SA 4.0
+```
