@@ -48,5 +48,6 @@ $$
 
 ## License
 
-By contributing, you agree that your contribution will be released under the repository's MIT License.
+By contributing, you agree that your contribution will be released under the repository's Creative Commons Attribution-ShareAlike 4.0 International License.
 
+Contributors should preserve attribution to Eduardo J. Barrios (GitHub: edujbarrio) and keep derivative versions under the same license.

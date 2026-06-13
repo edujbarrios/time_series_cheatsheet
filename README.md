@@ -35,5 +35,9 @@ Everything is plain Markdown so the project stays easy to read, fork, translate,
 
 ## License
 
-This project is released under the [MIT License](LICENSE).
+This project is released under the [Creative Commons Attribution-ShareAlike 4.0 International License](LICENSE).
 
+Attribution is required to:
+
+**Eduardo J. Barrios**  
+GitHub: **edujbarrio**
