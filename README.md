@@ -1,12 +1,14 @@
 # Time Series Cheatsheet
 
-An open-source, Markdown-first cheatsheet for time series analysis, forecasting, volatility modeling, and practical Python workflows.
+An open-source, Markdown-first reference for time series analysis, forecasting, volatility modeling, and practical Python workflows.
 
-This repository is designed to be useful as:
+Built to be a powerful GitHub cheatsheet: compact enough for quick review, complete enough to guide model choice, and practical enough to move from formulas to code.
 
-- a quick reference for exams and interviews;
-- a compact field guide for choosing models;
-- a starting point for contributors who want to improve explanations, formulas, examples, and translations.
+Start here:
+
+- [Full cheatsheet](CHEATSHEET.md): notation, stationarity, ACF/PACF, ARIMA-family models, volatility, risk metrics, and neural sequence models.
+- [Code examples](CODE_EXAMPLES.md): copy-friendly Python snippets for `statsmodels`, `arch`, `prophet`, Keras, and PyTorch.
+- [Contributing](CONTRIBUTING.md): improve formulas, examples, translations, and explanations.
 
 ## Contents
 
