@@ -7,12 +7,14 @@ Built to be a powerful GitHub cheatsheet: compact enough for quick review, compl
 Start here:
 
 - [Full cheatsheet](CHEATSHEET.md): notation, stationarity, ACF/PACF, ARIMA-family models, volatility, risk metrics, and neural sequence models.
+- [Content chapters](content/README.md): concept-by-concept Markdown files ordered for GitHub browsing.
 - [Code examples](CODE_EXAMPLES.md): copy-friendly Python snippets for `statsmodels`, `arch`, `prophet`, Keras, and PyTorch.
 - [Contributing](CONTRIBUTING.md): improve formulas, examples, translations, and explanations.
 
 ## Contents
 
 - [Complete cheatsheet](CHEATSHEET.md)
+- [Content chapters](content/README.md)
 - [Python code examples](CODE_EXAMPLES.md)
 - [Contributing guide](CONTRIBUTING.md)
 
