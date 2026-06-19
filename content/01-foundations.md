@@ -12,6 +12,7 @@ A time series is a sequence of observations ordered by time.
 | Information set | $I_t=\{y_1,y_2,\ldots,y_t\}$ | Data available up to time $t$. |
 | Point forecast | $f_{t,h}$ | Predicted value for $Y_{t+h}$. |
 | Forecast error | $e_{t,h}=y_{t+h}-f_{t,h}$ | Actual minus predicted. |
+| Prediction interval | $[L_{t,h},U_{t,h}]$ | Range intended to contain $Y_{t+h}$ with stated coverage. |
 
 ## Core Notation
 
@@ -27,3 +28,10 @@ A time series is a sequence of observations ordered by time.
 | $s$ | Seasonal period. |
 | $\beta^\top X_t$ | Contribution from exogenous regressors. |
 
+## Forecast Objects
+
+| Object | Formula | Meaning |
+|---|---|---|
+| Conditional mean forecast | $\hat{y}_{t+h\mid t}=E(Y_{t+h}\mid I_t)$ | Best squared-error point forecast. |
+| Forecast error | $e_{t+h\mid t}=y_{t+h}-\hat{y}_{t+h\mid t}$ | Realized miss after the future value is observed. |
+| Approximate prediction interval | $\hat{y}_{t+h\mid t}\pm z_{1-\alpha/2}\hat{\sigma}_h$ | Common normal-error interval with horizon-specific uncertainty. |

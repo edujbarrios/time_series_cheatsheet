@@ -40,3 +40,10 @@ $$
 \alpha+\beta<1
 $$
 
+Long-run variance for stationary GARCH(1,1):
+
+$$
+E(\sigma_t^2)=\frac{\omega}{1-\alpha-\beta}
+$$
+
+Model the mean first, then fit ARCH/GARCH to residuals or returns. Always inspect standardized residuals and squared standardized residuals after fitting.

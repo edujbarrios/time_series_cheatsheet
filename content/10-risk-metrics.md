@@ -38,6 +38,12 @@ $$
 VaR_t^\alpha=\mu_t+z_\alpha\sigma_t
 $$
 
+If $L$ is modeled as a normally distributed loss, the left-tail quantile convention is often written:
+
+$$
+VaR_\alpha=\mu_L+\sigma_L\Phi^{-1}(1-\alpha)
+$$
+
 ## Backtesting VaR
 
 Define an exception indicator:
@@ -78,3 +84,8 @@ $$
 
 VaR gives a threshold. Expected Shortfall gives the average severity past that threshold.
 
+For normally distributed losses:
+
+$$
+ES_\alpha=\mu_L+\sigma_L\frac{\varphi(z_{1-\alpha})}{\alpha}
+$$

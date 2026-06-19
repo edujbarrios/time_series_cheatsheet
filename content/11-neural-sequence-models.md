@@ -6,6 +6,12 @@
 | LSTM | Hidden state plus memory cell and gates | Longer dependencies | More parameters. |
 | GRU | Gated recurrent unit without separate cell | Efficient memory model | Less expressive in some tasks. |
 
+Basic recurrent update:
+
+$$
+h_t=\tanh(W_xx_t+W_hh_{t-1}+b)
+$$
+
 ## Forecasting Setup
 
 Typical supervised forecasting setup:
@@ -25,3 +31,10 @@ Typical supervised forecasting setup:
 | Scale drift | Refit or monitor scaling assumptions. |
 | Leakage risk | Fit scalers and feature engineering only on training data. |
 
+## Horizon Strategies
+
+| Strategy | Idea | Tradeoff |
+|---|---|---|
+| Recursive | Predict one step, feed predictions back in. | Simple but errors compound. |
+| Direct | Train one model per horizon. | Less compounding, more models. |
+| Multi-output | Predict the full horizon at once. | Captures horizon dependence, needs enough data. |

@@ -3,7 +3,7 @@
 SARIMA adds seasonal structure to ARIMA.
 
 $$
-SARIMA(p,d,q)\times(P,D,Q)_s
+\operatorname{SARIMA}(p,d,q)\times(P,D,Q)_s
 $$
 
 General lag-operator form:
@@ -39,8 +39,7 @@ Seasonal identification:
 Example:
 
 $$
-SARIMA(1,0,1)\times(0,1,1)_{12}
+\operatorname{SARIMA}(1,0,1)\times(0,1,1)_{12}
 $$
 
 This means AR(1), no regular differencing, MA(1), seasonal differencing 1, seasonal MA(1), and monthly annual seasonality.
-

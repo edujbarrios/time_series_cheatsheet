@@ -37,3 +37,11 @@ $$
 | Additive seasonality | Seasonal amplitude is stable. |
 | Multiplicative seasonality | Seasonal amplitude grows with the level. |
 
+## When It Works Well
+
+| Situation | Why it helps |
+|---|---|
+| Multiple seasonalities | Fourier terms can represent smooth repeating patterns. |
+| Known events | Holiday/event regressors can isolate calendar effects. |
+| Trend breaks | Changepoints allow piecewise trend changes. |
+| Strong autocorrelated residuals | Add ARIMA-style residual modeling or compare against SARIMA. |

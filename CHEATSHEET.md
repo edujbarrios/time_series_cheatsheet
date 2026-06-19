@@ -4,6 +4,8 @@ Created by Eduardo J. Barrios and contributors.
 
 This is the main navigation page for the cheatsheet. The content is organized by concept inside [`content/`](content/) so each topic can evolve independently.
 
+All formulas are written for GitHub Markdown math rendering. When editing table formulas, prefer LaTeX commands such as `\lvert x\rvert` instead of raw `|x|`, because unescaped pipes can be interpreted as table separators.
+
 ## Content
 
 | Order | Topic | File |
@@ -24,4 +26,3 @@ This is the main navigation page for the cheatsheet. The content is organized by
 ## Code
 
 Practical snippets live in [CODE_EXAMPLES.md](CODE_EXAMPLES.md).
-

@@ -20,13 +20,17 @@ $$
 
 | Value of $\phi$ | Interpretation |
 |---|---|
-| $|\phi|<1$ | Stationary, mean reverting. |
+| $\lvert\phi\rvert<1$ | Stationary, mean reverting. |
 | $\phi\approx0$ | Low persistence. |
 | $\phi\approx1$ | High persistence. |
 | $\phi=1$ | Random walk, non-stationary. |
 | $\phi<0$ | Alternating autocorrelation. |
 
-For AR(1), $\rho_k=\phi^k$.
+For AR(1), $\rho_k=\phi^k$ and the unconditional mean is:
+
+$$
+E(Y_t)=\frac{c}{1-\phi}, \qquad \lvert\phi\rvert<1
+$$
 
 ## MA(q)
 
@@ -49,7 +53,7 @@ $$
 ## ARIMA(p,d,q)
 
 $$
-ARIMA(p,d,q)=ARMA(p,q)\text{ on }(1-L)^dY_t
+\operatorname{ARIMA}(p,d,q)=\operatorname{ARMA}(p,q)\text{ on }(1-L)^dY_t
 $$
 
 | Parameter | Meaning |
@@ -58,5 +62,6 @@ $$
 | $d$ | Differencing order. |
 | $q$ | MA order. |
 
-If $d=0$, then $ARIMA(p,0,q)=ARMA(p,q)$.
+If $d=0$, then $\operatorname{ARIMA}(p,0,q)=\operatorname{ARMA}(p,q)$.
 
+Use the smallest differencing order that makes the series roughly stationary. Over-differencing can create unnecessary negative autocorrelation and noisier forecasts.

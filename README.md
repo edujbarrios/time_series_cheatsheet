@@ -11,6 +11,8 @@ Start here:
 - [Code examples](CODE_EXAMPLES.md): copy-friendly Python snippets for `statsmodels`, `arch`, `prophet`, Keras, and PyTorch.
 - [Contributing](CONTRIBUTING.md): improve formulas, examples, translations, and explanations.
 
+Formula note: math is written with GitHub-compatible Markdown LaTeX. Inline formulas use `$...$`, display formulas use `$$...$$`, and table formulas avoid raw pipe characters by using commands such as `\lvert x\rvert`.
+
 ## Contents
 
 - [Complete cheatsheet](CHEATSHEET.md)
@@ -31,6 +33,7 @@ Start here:
 - RNN, LSTM, and GRU forecasting basics
 - Forecast evaluation metrics
 - Practical model selection rules
+- Prediction intervals, residual checks, and leakage-safe validation
 - Python examples with `statsmodels`, `arch`, `prophet`, Keras, and PyTorch
 
 ## Repository Philosophy
