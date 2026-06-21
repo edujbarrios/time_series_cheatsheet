@@ -18,7 +18,7 @@ $$
 
 ## Value at Risk
 
-VaR is a loss threshold exceeded with tail probability $\alpha$:
+For a loss variable $L$, VaR is the loss threshold exceeded with tail probability $\alpha$:
 
 $$
 P(L>VaR_\alpha)=\alpha
@@ -32,16 +32,20 @@ $$
 
 For a 95 percent VaR, $\alpha=0.05$.
 
-Delta-normal form:
+If $L$ is modeled as a normally distributed loss:
 
 $$
-VaR_t^\alpha=\mu_t+z_\alpha\sigma_t
+VaR_\alpha=\mu_L+\sigma_L z_{1-\alpha}
 $$
 
-If $L$ is modeled as a normally distributed loss, the left-tail quantile convention is often written:
+where $z_{1-\alpha}=\Phi^{-1}(1-\alpha)$.
+
+For return or P&L conventions, signs may flip. State whether the variable is a loss, return, or portfolio value before applying VaR.
+
+Delta-normal loss approximation:
 
 $$
-VaR_\alpha=\mu_L+\sigma_L\Phi^{-1}(1-\alpha)
+VaR_t^\alpha=\mu_{L,t}+z_{1-\alpha}\sigma_{L,t}
 $$
 
 ## Backtesting VaR
@@ -71,7 +75,7 @@ $$
 Under correct calibration:
 
 $$
-N\sim Binomial(T,\alpha)
+N\sim \operatorname{Binomial}(T,\alpha)
 $$
 
 ## Expected Shortfall
@@ -89,3 +93,5 @@ For normally distributed losses:
 $$
 ES_\alpha=\mu_L+\sigma_L\frac{\varphi(z_{1-\alpha})}{\alpha}
 $$
+
+Here $\varphi(\cdot)$ is the standard normal density.
